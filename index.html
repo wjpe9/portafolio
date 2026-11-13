@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio de Wesley Juanpedro Condori Mozo. Ingeniería Informática y de Sistemas, desarrollo web y proyectos con HTML, CSS y JavaScript.">
+  <meta name="author" content="Wesley Juanpedro Condori Mozo">
+  <meta name="theme-color" content="#121419">
+  <title>Wesley Condori — Desarrollo web</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#principal">Saltar al contenido</a>
+
+  <aside class="sidebar" aria-label="Barra lateral">
+    <div class="sidebar-top">
+      <a class="identity" href="#inicio" aria-label="Wesley Condori, ir al inicio">wc<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Abrir navegación">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+      <a href="#inicio" class="nav-link is-active" aria-current="page"><span class="nav-nr">01</span> Inicio</a>
+      <a href="#proyectos" class="nav-link"><span class="nav-nr">02</span> Proyectos</a>
+      <a href="#conocimientos" class="nav-link"><span class="nav-nr">03</span> Conocimientos</a>
+      <a href="#contacto" class="nav-link"><span class="nav-nr">04</span> Contacto</a>
+    </nav>
+    <div class="sidebar-bottom">
+      <p>Desarrollo web</p>
+      <span>Portafolio personal</span>
+    </div>
+  </aside>
+
+  <main id="principal" class="main-content">
+    <div class="page-container">
+      <section class="intro" id="inicio" aria-labelledby="intro-title">
+        <div class="eyebrow"><span class="eyebrow-square" aria-hidden="true"></span> DESARROLLO WEB / PORTAFOLIO</div>
+        <h1 id="intro-title">Wesley <span>Juanpedro</span><br>Condori Mozo<span class="name-period">.</span></h1>
+        <div class="intro-bottom">
+          <p class="role">Desarrollador web<br><span>Ingeniería Informática y de Sistemas · UNSAAC</span></p>
+          <div class="intro-aside">
+            <p>Con estudios concluidos en Ingeniería Informática y de Sistemas en la UNSAAC. Aquí presento proyectos de desarrollo web, gestión de datos y consumo de APIs.</p>
+            <a href="#proyectos" class="simple-link">Ver proyectos <span aria-hidden="true">↘</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects-section" id="proyectos" aria-labelledby="projects-title">
+        <div class="section-head">
+          <div><p class="section-kicker">01 / PROYECTOS</p><h2 id="projects-title">Proyectos realizados</h2></div>
+          <p class="section-count">03 proyectos</p>
+        </div>
+
+        <article class="project" aria-labelledby="project-rutas">
+          <div class="project-copy">
+            <span class="project-type">01 <span class="separator">/</span> SITIO WEB MULTIPÁGINA</span>
+            <h3 id="project-rutas">Rutas Cusco</h3>
+            <p>Sitio web de turismo con catálogo de tours, páginas de información y formularios. Incluye filtros y adaptación a distintas pantallas.</p>
+            <ul class="tech-list" aria-label="Tecnologías utilizadas"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <div class="project-actions">
+              <a class="demo-link" href="proyectos/rutas-cusco/index.html" target="_blank" rel="noopener noreferrer">Ver proyecto <span aria-hidden="true">↗</span></a>
+              <span class="unavailable">Código en GitHub: pendiente</span>
+            </div>
+          </div>
+          <a class="project-image" href="proyectos/rutas-cusco/index.html" target="_blank" rel="noopener noreferrer" aria-label="Abrir Rutas Cusco">
+            <img src="assets/images/rutas-cusco.webp" alt="Vista de la página Rutas Cusco con su portada y navegación" width="1300" height="758" loading="lazy" decoding="async">
+            <span class="preview-tag">Vista del proyecto <span aria-hidden="true">↗</span></span>
+          </a>
+        </article>
+
+        <article class="project" aria-labelledby="project-porter">
+          <div class="project-copy">
+            <span class="project-type">02 <span class="separator">/</span> APLICACIÓN WEB</span>
+            <h3 id="project-porter">Porter Desk</h3>
+            <p>Gestión de reservas con registros, filtros, cálculos automáticos y exportación CSV. Los datos se conservan en el navegador.</p>
+            <ul class="tech-list" aria-label="Tecnologías utilizadas"><li>JavaScript</li><li>DOM</li><li>localStorage</li></ul>
+            <div class="project-actions">
+              <a class="demo-link" href="proyectos/porter-desk/index.html" target="_blank" rel="noopener noreferrer">Ver proyecto <span aria-hidden="true">↗</span></a>
+              <span class="unavailable">Código en GitHub: pendiente</span>
+            </div>
+          </div>
+          <a class="project-image" href="proyectos/porter-desk/index.html" target="_blank" rel="noopener noreferrer" aria-label="Abrir Porter Desk">
+            <img src="assets/images/porter-desk.webp" alt="Vista del panel Porter Desk con reservas y estadísticas" width="1300" height="832" loading="lazy" decoding="async">
+            <span class="preview-tag">Vista del proyecto <span aria-hidden="true">↗</span></span>
+          </a>
+        </article>
+
+        <article class="project" aria-labelledby="project-atmos">
+          <div class="project-copy">
+            <span class="project-type">03 <span class="separator">/</span> APLICACIÓN WEB + API</span>
+            <h3 id="project-atmos">Atmos</h3>
+            <p>Aplicación del clima con búsqueda de ciudades, pronóstico diario y por horas, favoritos y conversión de temperatura mediante Open-Meteo.</p>
+            <ul class="tech-list" aria-label="Tecnologías utilizadas"><li>Fetch API</li><li>JavaScript</li><li>REST</li></ul>
+            <div class="project-actions">
+              <a class="demo-link" href="proyectos/atmos/index.html" target="_blank" rel="noopener noreferrer">Ver proyecto <span aria-hidden="true">↗</span></a>
+              <span class="unavailable">Código en GitHub: pendiente</span>
+            </div>
+          </div>
+          <a class="project-image" href="proyectos/atmos/index.html" target="_blank" rel="noopener noreferrer" aria-label="Abrir Atmos">
+            <img src="assets/images/atmos.webp" alt="Vista de Atmos con datos del clima y pronósticos" width="1052" height="770" loading="lazy" decoding="async">
+            <span class="preview-tag">Vista del proyecto <span aria-hidden="true">↗</span></span>
+          </a>
+        </article>
+      </section>
+
+      <section class="knowledge-section" id="conocimientos" aria-labelledby="knowledge-title">
+        <div class="section-head"><div><p class="section-kicker">02 / CONOCIMIENTOS</p><h2 id="knowledge-title">Tecnologías y herramientas</h2></div></div>
+        <div class="knowledge-grid">
+          <div class="knowledge-unit"><h3>Desarrollo web</h3><p>HTML, CSS, JavaScript, PHP, WordPress.</p></div>
+          <div class="knowledge-unit"><h3>Frameworks y entorno</h3><p>React.js, Node.js, Express.js.</p></div>
+          <div class="knowledge-unit"><h3>Lenguajes</h3><p>Python, C#, Java, C++ (básico).</p></div>
+          <div class="knowledge-unit"><h3>Datos y análisis</h3><p>SQL Server, MATLAB, Excel, Power BI.</p></div>
+          <div class="knowledge-unit"><h3>Herramientas</h3><p>Git, GitHub, LaTeX.</p></div>
+          <div class="knowledge-unit"><h3>Conocimientos básicos</h3><p>Nest.js, Angular.js.</p></div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contacto" aria-labelledby="contact-title">
+        <div class="section-head"><div><p class="section-kicker">03 / CONTACTO</p><h2 id="contact-title">Contacto</h2></div></div>
+        <div class="contact-content">
+          <div><p>Correo electrónico</p><a href="mailto:wjpe901@gmail.com" class="contact-email">wjpe901@gmail.com <span aria-hidden="true">↗</span></a></div>
+          <div class="profiles"><p>GitHub</p><a href="https://github.com/wjpe9" target="_blank" rel="noopener noreferrer" aria-label="Ver perfil de GitHub de Wesley">github.com/wjpe9 <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </section>
+
+      <footer class="footer"><span>© <span id="year">2026</span> Wesley Juanpedro Condori Mozo</span><a href="#inicio">Volver arriba ↑</a></footer>
+    </div>
+  </main>
+</body>
+</html>
