@@ -1,4 +1,4 @@
-# Portafolio web — Wesley Juanpedro Condori Mozo
+# Portafolio web - Wesley Juanpedro Condori Mozo
 
 Portafolio personal en español. Diseño oscuro sobrio, con tipografía compacta y tres proyectos de demostración incluidos. La sección de tecnologías y herramientas se basa en el CV del autor. La formación se presenta como estudios concluidos, sin afirmar titulación.
 
